@@ -1,1 +1,1 @@
-# c-_practice
+This repository contains C++ exercises and small programs I completed in 2026 while learning programming fundamentals through Bro Code's YouTube tutorials.Most exercises were written independently, with occasional AI-assisted debugging and explanations.Topics include variables, data types, operators, conditionals, user input, mathematical functions, and small interactive programs. These are beginner-level learning exercises, and some may contain logical errors or incomplete input validation that I plan to fix later
